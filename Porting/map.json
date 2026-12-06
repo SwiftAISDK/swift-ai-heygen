@@ -25,7 +25,8 @@
       "Sources/SwiftAIHeyGen/HeyGenProvider.swift",
       "Sources/SwiftAIHeyGen/HeyGenVideoInputs.swift",
       "Sources/SwiftAIHeyGen/HeyGenVideoModel.swift",
-      "Sources/SwiftAIHeyGen/HeyGenVideoModelOptions.swift"
+      "Sources/SwiftAIHeyGen/HeyGenVideoModelOptions.swift",
+      "Sources/SwiftAIHeyGen/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIHeyGenTests/FixtureDownloadTransport.swift",

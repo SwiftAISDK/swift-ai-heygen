@@ -25,7 +25,8 @@
       "Packages/swift-ai-heygen/Sources/SwiftAIHeyGen/HeyGenProvider.swift",
       "Packages/swift-ai-heygen/Sources/SwiftAIHeyGen/HeyGenVideoInputs.swift",
       "Packages/swift-ai-heygen/Sources/SwiftAIHeyGen/HeyGenVideoModel.swift",
-      "Packages/swift-ai-heygen/Sources/SwiftAIHeyGen/HeyGenVideoModelOptions.swift"
+      "Packages/swift-ai-heygen/Sources/SwiftAIHeyGen/HeyGenVideoModelOptions.swift",
+      "Packages/swift-ai-heygen/Sources/SwiftAIHeyGen/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Packages/swift-ai-heygen/Tests/SwiftAIHeyGenTests/FixtureDownloadTransport.swift",

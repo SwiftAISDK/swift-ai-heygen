@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/heygen",
-      "reviewedVersion": "3.0.29",
+      "reviewedVersion": "3.0.32",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.heyGen`, `HeyGenVideoModel`, `HeyGenVideoModelOptions`, `HeyGenVideoAsset`, `HeyGen*Tests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.heyGen`, `HeyGenVideoModel`, `HeyGenVideoModelOptions`, `HeyGenVideoAsset`, `HeyGen*Tests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-iwif14nguCECfzCeWUQ9JODUyl1w0jysxRwUC0VK25Z9czvNHKY1IqUb2j8I6FxP0jA5zdmZPG4yYk9wE/ZpqA==",
-      "sourceRef": "npm:@ai-sdk/heygen@3.0.29",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-evTE/TM+CurWBfxceCcPpsafLeDRbDZwHbZrikrmIylxcOJpltBsup2pD/LNt87y5kxud7UxFcn73DUJjjvdPg==",
+      "sourceRef": "npm:@ai-sdk/heygen@3.0.32",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }

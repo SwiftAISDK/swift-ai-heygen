@@ -20,7 +20,7 @@ public struct HeyGenProviderSettings: Sendable {
     }
 }
 
-public let heyGenProviderVersion = "3.0.29"
+public let heyGenProviderVersion = "3.0.32"
 
 public final class HeyGenProvider: AIProvider, AIDecisionProvider, Sendable {
     public let providerID = "heygen"
