@@ -5,7 +5,7 @@ public func heygenModelCapabilities(_ modelID: String) -> AIModelCapabilityDescr
     publishedModelCatalog.description(for: modelID)
 }
 
-// Source: @ai-sdk/heygen@3.0.32 published model capability lookup.
+// Source: @ai-sdk/heygen@3.0.36 published model capability lookup.
 private let publishedModelCatalog = try! AIModelCapabilityCatalog(
     provider: "heygen",
     groupsJSON: #"""
